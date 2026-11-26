@@ -90,3 +90,8 @@ Adjust delays and add robust error checking as needed.
 
 Secure your Firebase with auth tokens before production.
 
+## Engineering context and validation
+
+Documented LCD and GSM pin assignments overlap on pin 7, and GSM and LED overlap on pin 8. Resolve before wiring; verify voltage levels and protect attendance data.
+
+[Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.

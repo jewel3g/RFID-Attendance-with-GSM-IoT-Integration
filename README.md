@@ -95,3 +95,7 @@ Secure your Firebase with auth tokens before production.
 Documented LCD and GSM pin assignments overlap on pin 7, and GSM and LED overlap on pin 8. Resolve before wiring; verify voltage levels and protect attendance data.
 
 [Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
+
+## Proposed system reliability and privacy review
+
+Define RFID event identifiers and timestamps, duplicate suppression, offline buffering and GSM reconnect behavior. Verify network outage recovery, tag read errors and record consistency. Use synthetic identifiers for public test data; avoid publishing personal attendance records or modem credentials.
